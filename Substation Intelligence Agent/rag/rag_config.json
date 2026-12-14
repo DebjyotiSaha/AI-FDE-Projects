@@ -1,0 +1,21 @@
+{
+  "embed_model": "text-embedding-3-small",
+  "semantic_min_score": 0.263,
+  "keyword_min_score": 0.1,
+  "evaluation": {
+    "loo_hit_rate_at_3": {
+      "semantic": 0.754,
+      "keyword": 0.807,
+      "same-problem lookup": 0.667,
+      "random same-problem": 0.482
+    },
+    "loo_queries": 57,
+    "everyday_precision_at_3": {
+      "semantic": 0.595,
+      "keyword": 0.381
+    }
+  },
+  "n_records": 73,
+  "dim": 1536,
+  "built_at": "2026-11-20T13:19:29+00:00"
+}
