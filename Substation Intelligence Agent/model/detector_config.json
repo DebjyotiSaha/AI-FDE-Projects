@@ -1,0 +1,21 @@
+{
+  "threshold": 8.5,
+  "false_alarm_budget": 0.15,
+  "scored_days": 7,
+  "smoothing": "6h",
+  "max_train_days": 365,
+  "validation_share": 0.2,
+  "signals": [
+    "y_heat_power",
+    "y_return_temp",
+    "r_hc1_tracking_error",
+    "r_dhw_tracking_error"
+  ],
+  "evaluation": {
+    "auc_combined": 0.714,
+    "detection_rate": 0.429,
+    "false_alarm_rate": 0.138,
+    "fault_cases_evaluated": 49,
+    "normal_cases_evaluated": 65
+  }
+}
