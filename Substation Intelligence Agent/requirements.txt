@@ -1,0 +1,30 @@
+# Tested with Python 3.13 (Anaconda) on Windows 11 and exactly these versions.
+# Install: pip install -r requirements.txt
+
+# data and models
+numpy==2.1.3
+pandas==2.2.3
+pyarrow==23.0.0
+scikit-learn==1.6.1
+matplotlib==3.10.0
+
+# fault-record search (embeddings + vector index)
+openai==2.16.0
+faiss-cpu==1.16.0
+python-dotenv==1.1.0
+
+# tools, agent and app
+mcp==2.3.0
+pydantic==2.14.4
+langgraph==1.0.6
+langchain-core==1.2.8
+langchain-openai==1.1.7
+streamlit==1.45.1
+altair==5.5.0
+
+# notebooks
+jupyter==1.1.1
+ipykernel==6.29.5
+
+# tests (python -m pytest - no API key needed)
+pytest==8.3.4
