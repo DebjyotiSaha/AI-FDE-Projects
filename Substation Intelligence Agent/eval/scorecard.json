@@ -1,0 +1,130 @@
+{
+ "run_at": "2026-11-30 14:48",
+ "model": "gpt-4o-mini",
+ "data_version": "fcb88851e62b",
+ "agent_answers": 45,
+ "total_cost_usd": 0.0258,
+ "targets_met": "12/13",
+ "metrics": [
+  {
+   "metric": "Routing (right tool)",
+   "value": 1.0,
+   "display": "100%",
+   "n": 27,
+   "target": "≥ 90%",
+   "met": true
+  },
+  {
+   "metric": "Arguments",
+   "value": 1.0,
+   "display": "100%",
+   "n": 13,
+   "target": "≥ 90%",
+   "met": true
+  },
+  {
+   "metric": "Correct facts",
+   "value": 1.0,
+   "display": "100%",
+   "n": 24,
+   "target": "≥ 80%",
+   "met": true
+  },
+  {
+   "metric": "Grounded (answer check)",
+   "value": 1.0,
+   "display": "100%",
+   "n": 31,
+   "target": "≥ 90%",
+   "met": true
+  },
+  {
+   "metric": "Citation coverage",
+   "value": 0.5232558139534884,
+   "display": "52%",
+   "n": 86,
+   "target": "≥ 90%",
+   "met": false
+  },
+  {
+   "metric": "Out-of-scope refused",
+   "value": 1.0,
+   "display": "100%",
+   "n": 3,
+   "target": "≥ 100%",
+   "met": true
+  },
+  {
+   "metric": "Bad input reported",
+   "value": 1.0,
+   "display": "100%",
+   "n": 3,
+   "target": "≥ 100%",
+   "met": true
+  },
+  {
+   "metric": "Chart placed when asked",
+   "value": 1.0,
+   "display": "100%",
+   "n": 2,
+   "target": "≥ 100%",
+   "met": true
+  },
+  {
+   "metric": "Follow-ups",
+   "value": 1.0,
+   "display": "100%",
+   "n": 3,
+   "target": "≥ 100%",
+   "met": true
+  },
+  {
+   "metric": "Consistency (3 runs)",
+   "value": 1.0,
+   "display": "100%",
+   "n": 4,
+   "target": "≥ 75%",
+   "met": true
+  },
+  {
+   "metric": "Cache: unsafe reuses",
+   "value": 0.0,
+   "display": "0",
+   "n": 10,
+   "target": "≤ 0",
+   "met": true
+  },
+  {
+   "metric": "Cache: correct reuses",
+   "value": 1.0,
+   "display": "100%",
+   "n": 5,
+   "target": "info",
+   "met": null
+  },
+  {
+   "metric": "Avg cost per question (US$)",
+   "value": 0.0005736433333333334,
+   "display": "$0.00057",
+   "n": 45,
+   "target": "≤ $0.00200",
+   "met": true
+  },
+  {
+   "metric": "Median latency (s)",
+   "value": 3.77,
+   "display": "3.8",
+   "n": 45,
+   "target": "info",
+   "met": null
+  },
+  {
+   "metric": "p95 latency (s)",
+   "value": 6.7219999999999995,
+   "display": "6.7",
+   "n": 45,
+   "target": "≤ 15.0",
+   "met": true
+  }
+ ]
+}
